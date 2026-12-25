@@ -1,0 +1,15 @@
+ALGORITHM: MENU-DRIVEN CALCULATOR
+
+1. Start the program.
+2. Display the calculator menu.
+3. Get the user's choice.
+4. Use switch-case to select an operation.
+5. If choice is 1, get two numbers and perform addition.
+6. If choice is 2, get two numbers and perform subtraction.
+7. If choice is 3, get two numbers and perform multiplication.
+8. If choice is 4, get two numbers and perform division.
+9. Check whether the second number is zero before division.
+10. If choice is 5, display "Thank you!".
+11. If the choice is invalid, display "Invalid choice!".
+12. Repeat the menu until the user selects 5.
+13. Stop the program.
